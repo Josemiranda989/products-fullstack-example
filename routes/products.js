@@ -1,15 +1,17 @@
 var express = require('express');
-const { list, detail, newProd, deleteProd} = require('../controllers/products.controller');
+const { list, detail, newProd, deleteProd, last} = require('../controllers/products.controller');
 var router = express.Router();
 
 // Listado de productos
 router.get('/', list)
+// Ultimo producto
+router.get('/', last)
 // Detalle de un producto
 router.get('/detail/:id', detail)
-// Listado de productos
+// Nuevo producto
 router.post('/create', newProd)
-// Listado de productos
-router.get('/delete/:id', deleteProd)
+// Eliminar producto
+router.delete('/delete/:id', deleteProd)
 
 
 

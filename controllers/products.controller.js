@@ -5,6 +5,12 @@ module.exports = {
         }
         res.json(response)
     },
+        last: (req, res) =>{
+        const response = {
+            message: 'Ultimo producto'
+        }
+        res.json(response)
+    },
     detail: (req, res) =>{
         const response = {
             message: 'detalle de producto'
