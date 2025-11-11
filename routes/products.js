@@ -5,7 +5,7 @@ var router = express.Router();
 // Listado de productos
 router.get('/', list)
 // Ultimo producto
-router.get('/', last)
+router.get('/last', last)
 // Detalle de un producto
 router.get('/detail/:id', detail)
 // Nuevo producto
